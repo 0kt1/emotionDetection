@@ -4,7 +4,6 @@ __pycache__/
 *.pyo
 *.pyd
 *.pkl
-*.h5
 *.hdf5
 *.ckpt
 *.pb
