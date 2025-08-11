@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+*.tflite
+*.log
+*.tmp
+*.sqlite3
+instance/
+.env
+.env.*
+.vscode/
+.idea/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# FastAPI / Uvicorn
+*.db
+*.pid
+
+# Node / React
+node_modules/
+build/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Media / Uploads
+uploads/
+static/
+media/
+
+# FER dataset / folder
+fer/
